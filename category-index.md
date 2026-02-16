@@ -1,1 +1,1 @@
-adadad
+[Go deeper](./inner/old_page)
