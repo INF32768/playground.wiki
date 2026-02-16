@@ -1,1 +1,1 @@
-this is an ancient page. [Go back to the home page](../Home)
+this is an ancient page. [Go back to the home page](./Home)

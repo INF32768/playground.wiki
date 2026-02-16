@@ -1,1 +1,1 @@
-[Go deeper](./inner/old_page)
+[Go deeper](./old_page)
