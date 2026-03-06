@@ -1,2 +1,2 @@
 Welcome to the playground wiki!
-[Click me](./new_page)
+[Click me](./new_page#Subtitle)
